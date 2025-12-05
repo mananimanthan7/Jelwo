@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyJelwo Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+  
+    <!-- Main Header -->
+    <div class="main-header">
+        <div class="header-container">
+            
+            <div class="logo">
+                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352" alt="JELWO Logo">
+            </div>
+            <div class="delivery-info">Free UK standard delivery on all orders.</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search product...">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="nav-icons">
+                <a href="login.html" class="icon-link">
+                    <i class="fas fa-user"></i>
+                    <span>Account</span>
+                </a>
+                
+                <a href="wishlist.html" class="icon-link">
+                    <i class="fas fa-heart"></i>
+                    <span>Wishlist</span>
+                    <span class="count-badge">0</span>
+                </a>
+                
+                <a href="" class="icon-link">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Cart</span>
+                    <span class="count-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-sidebar-header">
+        <p>New customers save 10% with code <b>WELCOME10</b></p>
+      </div>
+        <div class="cart-header">
+            <h2 class="cart-title">My shopping cart</h2>
+            <button class="close-btn" id="closeBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="free-shipping-bar">
+            <div>Spend Rs. 58.00 more and get free shipping!</div>
+            <div class="shipping-progress">
+                <div class="shipping-progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="cart-items">
+            <div class="cart-item">
+                <div class="item-image">
+                    <div>
+                      <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-21.jpg?v=1741607520&width=300" alt="">
+                    </div>
+                </div>
+                <div class="item-details">
+                    <div class="item-name">Flower nose pin</div>
+                    <div class="item-color">Color: Gold</div>
+                    <div class="item-price">Rs. 12.00</div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn">-</button>
+                        <input type="text" class="qty-input" value="1" readonly>
+                        <button class="qty-btn">+</button>
+                        <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <div class="item-image">
+                    <div>
+                      <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-6.jpg?v=1742442751&width=300" alt="">
+                    </div>
+                </div>
+                <div class="item-details">
+                    <div class="item-name">Simple Pearl earrings</div>
+                    <div class="item-color">Color: Gold</div>
+                    <div class="item-price">Rs. 15.00</div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn">-</button>
+                        <input type="text" class="qty-input" value="2" readonly>
+                        <button class="qty-btn">+</button>
+                        <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>Rs. 42.00</span>
+            </div>
+            <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+        </div>
+
+        <div class="suggestions">
+            <h3 class="suggestions-title">You might also like</h3>
+            <div style="display: flex; align-items: center; gap: 10px; padding: 10px 0;">
+                <div style="width: 40px; height: 40px; background: #f0f0f0; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-ring" style="color: #ffd700;"></i>
+                </div>
+                <span>Diamond Ring - Rs. 45.00</span>
+            </div>
+        </div>
+    </div>
+      
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <span class="phone">📞 (220) 123 456 7890</span>
+            </div>
+            
+            <div class="nav-center">
+              <div>
+                <a href="index.html">HOME</a>
+              </div>
+                <div class="dropdown">
+                    <a href="collection.html" class="dropbtn">SHOP <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="rings.html">RINGS</a>
+                        <a href="necklace.html">NECKLACES</a>
+                        <a href="bracelet.html">BRACELETS</a>
+                        <a href="earings.html">EARRINGS</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="simple.html" class="dropbtn">PRODUCTS <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="rings.html">RINGS</a>
+                        <a href="necklace.html">NECKLACES</a>
+                        <a href="bracelet.html">BRACELETS</a>
+                        <a href="earings.html">EARRINGS</a>
+                    </div>
+                </div>
+                <div>
+                <a href="blog.html">BLOG</a>
+                </div>
+                <div class="dropdown">
+                    <a href="about.html" class="dropbtn">PAGES <i class="fas fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="about.html">ABOUT US</a>
+                        <a href="faq.html">FAQ</a>
+                        <a href="contact.html">CONTACT</a>
+                        <a href="privacy&policies.html">PRIVACY POLICY</a>
+                        <a href="refundpolicies.html">REFUND POLICY</a>
+                        <a href="store-location.html">STORE LOCATION</a>
+                        <a href="delivery-return.html".html">SHIPPING & RETURNS</a>
+                        <a href="terms&conditions.html">TERMS OF SERVICE</a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#" class="try-at-home">FREE TRY AT HOME</a>
+        </div>
+    </nav>
+
+                                        <!-- slider -->
+  <div class="custom-slider">
+  <div class="custom-slides">
+    
+    <!-- Slide 1 -->
+    <div class="custom-slide custom-active">
+      <img src="images/slide1.jpg" alt="Slide 1" />
+      <div class="custom-overlay">
+        <img src="images/jewelry-4-slider-label.png" alt="">
+        <h2>Jewelry is our </h2>
+        <h2>passion.</h2>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="custom-slide">
+      <img src="images/slide2.jpg" alt="Slide 2" />
+      <div class="custom-overlay">
+        <img src="images/jewelry-4-slider-label.png" alt="">
+        <h2>Jewelry made  </h2>
+        <h2>with love.</h2>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="custom-slide">
+      <img src="images/slide3.jpg" alt="Slide 3" />
+      <div class="custom-overlay">
+        <img src="images/jewelry-4-slider-label.png" alt="">
+        <h2>Elegance is </h2>
+        <h2>our obsession</h2>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Arrows -->
+  <div class="custom-arrow custom-left">⟨</div>
+  <div class="custom-arrow custom-right">⟩</div>
+</div>
+
+
+
+<!-- discount blinking -->
+ <div class="banner">
+    <span class="banner-span">Diamonds for every excuse 1500+ designs under</span>
+    <span class="price">$200</span>
+  </div>
+
+
+                                <!-- main content -->
+<div class="image-section">
+  <!-- Left card -->
+  <div class="card">
+    <img src="images/model1.jpg" alt="Exquisite Collection">
+    <div class="overlay">
+      <p class="small-text">GET A 30% DISCOUNT</p>
+      <h2>Exquisite<br>collection</h2>
+      <button class="shop-btn">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Right card -->
+  <div class="card">
+    <img src="images/model2.jpg" alt="Diamond Necklace">
+    <div class="overlay">
+      <p class="small-text">20% OFF ON WASTAGE</p>
+      <h2>Diamond<br>necklace</h2>
+      <button class="shop-btn">SHOP NOW</button>
+    </div>
+  </div>
+</div>
+
+                                       <!-- slider of products -->
+  <div>
+      <h2 class="section-title">
+          POPULAR CATEGORY
+      </h2>
+  </div>
+<div>
+    <div class="product-container">
+        <div class="product">
+            <img src="images/rings.jpg" alt="Earrings">
+            <div class="card-content">
+                <p class="card-small-text">10 + ITEMS</p>
+                <h3 class="card-large-text">Bracelets</h3>
+                <a href="#" class="card-button">SHOP NOW</a>
+            </div>
+        </div>
+        <div class="product">
+            <img src="images/earing.jpg" alt="Bracelets">
+            <div class="card-content">
+                <p class="card-small-text">12 + ITEMS</p>
+                <h3 class="card-large-text">Necklace</h3>
+                <a href="#" class="card-button">SHOP NOW</a>
+            </div>
+        </div>
+        <div class="product">
+            <img src="images/bracelets.jpg" alt="Necklace">
+            <div class="card-content">
+                <p class="card-small-text">12 + ITEMS</p>
+                <h3 class="card-large-text">Pendant</h3>
+                <a href="#" class="card-button">SHOP NOW</a>
+            </div>
+        <!-- <div class="product">
+          <img src="images/pendants.jpg" alt="Pendant">
+          <div class="card-content">
+              <p class="card-small-text">12 + ITEMS</p>
+              <h3 class="card-large-text">Pendant</h3>
+              <a href="#" class="card-button">SHOP NOW</a>
+          </div>
+        </div> -->
+        </div>
+    </div>
+</div>
+
+                                                  <!-- Feature Section -->
+<section class="features">
+  <div class="feature">
+    <i class="fa-solid fa-truck"></i>
+    <div class="feature-text">
+      <h3>Free shipping</h3>
+      <p>Free shipping all order</p>
+    </div>
+  </div>
+  
+  <div class="feature">
+    <i class="fa-solid fa-headset"></i>
+    <div class="feature-text">
+      <h3>Quality support</h3>
+      <p>Contact us anytime</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <i class="fa-solid fa-rotate-left"></i>
+    <div class="feature-text">
+      <h3>Money return</h3>
+      <p>30 days for free return</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <i class="fa-solid fa-shield-halved"></i>
+    <div class="feature-text">
+      <h3>Secured payment</h3>
+      <p>Payment cards accepted</p>
+    </div>
+  </div>
+</section>
+
+
+                                <!-- /* NEW PRODUCTS */ -->
+
+<section class="products-section">
+  <h2 class="section-title">NEW JEWELRY</h2>
+  <div class="products">
+    
+    <!-- Product Card 1 -->
+   <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      <span class="discount">25%</span>
+      <img src="images/simplearing1.jpg" alt="Simple Pearl Earrings" />
+      
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">00</strong><span>DAY</span></div>
+        <div><strong class="hours">00</strong><span>HRS</span></div>
+        <div><strong class="minutes">00</strong><span>MIN</span></div>
+        <div><strong class="seconds">00</strong><span>SEC</span></div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Simple Pearl earrings</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+    
+       <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      <span class="discount">25%</span>
+      <img src="images/chicring1.jpg" alt="Chic Diamond Ring" />
+      
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">00</strong><span>DAY</span></div>
+        <div><strong class="hours">00</strong><span>HRS</span></div>
+        <div><strong class="minutes">00</strong><span>MIN</span></div>
+        <div><strong class="seconds">00</strong><span>SEC</span></div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Chic Diamond Ring</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+    
+   <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      <span class="discount">25%</span>
+      <img src="images/gemstonjumka1.jpg" alt="Gemstone Jhumkas" />
+      
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">00</strong><span>DAY</span></div>
+        <div><strong class="hours">00</strong><span>HRS</span></div>
+        <div><strong class="minutes">00</strong><span>MIN</span></div>
+        <div><strong class="seconds">00</strong><span>SEC</span></div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Gemstone Jhumkas</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+
+       <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      <span class="discount">25%</span>
+      <img src="images/dropgoldearing1.jpg" alt="Drop Gold Earings" />
+      
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">00</strong><span>DAY</span></div>
+        <div><strong class="hours">00</strong><span>HRS</span></div>
+        <div><strong class="minutes">00</strong><span>MIN</span></div>
+        <div><strong class="seconds">00</strong><span>SEC</span></div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Drop Gold Earings</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+<div class="button-container">
+      <button class="view-btn" >VIEW COLLECTIONS</button>
+</div>
+
+
+                                   <!-- video banner section -->
+<section class="promo-section">
+  <div class="promo-left">
+    <img src="images/jewelry-4-banner-3.jpg" alt="Earrings">
+    <div class="promo-overlay">
+      <h2>Unleash your<br> inner shine</h2>
+      <p>
+        It is a long established fact that a reader will be distracted by the 
+        readable content of a page when looking at its layout.
+      </p>
+      <button class="shop-btn">SHOP NOW</button>
+    </div>
+  </div>
+
+  <div class="promo-right">
+    <img src="images/jewelry-4-video-banner.jpg" alt="Necklace">
+    <div class="play-button" id="playBtn">
+      <span>&#9658;</span>
+    </div>
+  </div>
+</section>
+<!-- Video Modal -->
+<div class="video-modal" id="videoModal">
+  <div class="video-content">
+    <span class="close-btn" id="closeBtn">&times;</span>
+    <video id="promoVideo" controls>
+      <source src="images/promo.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video>
+  </div>
+</div>
+
+                                      <!-- countdown2 of products -->
+
+<section class="products-section">
+  <h2 class="section-title">NEW JEWELRY</h2>
+  <div class="products">
+    
+    <!-- Product Card 1 -->
+   <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      <span class="discount">25%</span>
+      <img src="images/simplearing1.jpg" alt="Simple Pearl Earrings" />
+      
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">1809</strong><span>DAY</span></div>
+        <div><strong class="hours">15</strong><span>HRS</span></div>
+        <div><strong class="minutes">2</strong><span>MIN</span></div>
+        <div><strong class="seconds">59</strong><span>SEC</span></div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Simple Pearl earrings</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+    
+       <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+     
+      <img src="images/jewelry-product-26.jpg" alt="Glitter Diamond Ring" />
+
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">1809</strong><span>DAY</span></div>
+        <div><strong class="hours">15</strong><span>HRS</span></div>
+        <div><strong class="minutes">02</strong><span>MIN</span></div>
+        <div><strong class="seconds">59</strong><span>SEC</span></div>
+      </div>
+     
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Glitter Diamond Ring</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+    
+   <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      
+      <img src="images/goldnosepin1.jpg" alt="Gold Nose Pin" />
+
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">1809</strong><span>DAY</span></div>
+        <div><strong class="hours">15</strong><span>HRS</span></div>
+        <div><strong class="minutes">02</strong><span>MIN</span></div>
+        <div><strong class="seconds">59</strong><span>SEC</span></div>
+      </div>
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Gold Nose Pin</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+
+       <!-- Product Card Template -->
+    <div class="product-card" data-discount="25" data-endtime="2025-08-30T23:59:59">
+      <span class="discount">25%</span>
+      <img src="images/gemstonjumka1.jpg" alt="Gemstone Jhumkas" />
+      
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><strong class="days">1809</strong><span>DAY</span></div>
+        <div><strong class="hours">20</strong><span>HRS</span></div>
+        <div><strong class="minutes">02</strong><span>MIN</span></div>
+        <div><strong class="seconds">59</strong><span>SEC</span></div>
+      </div>
+      
+      <!-- Product Info -->
+      <div class="product-info">
+        <p class="product-info-jewelry">JEWELRY</p>
+        <h3>Gemstone Jhumkas</h3>
+        <p class="discount-price">Rs. 15.00 <span class="old">Rs. 20.00</span></p>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<div class="button-container">
+  <button class="view-btn">VIEW COLLECTION</button>
+</div>
+
+
+
+<div>
+      <h2 class="section-title">
+          Happy customer
+      </h2>
+</div>
+<div class="testimonial-section">
+  <div class="testimonial-carousel">
+    <div class="testimonial-slide active">
+      <div class="testimonial-card">
+        <p>⭐⭐⭐⭐⭐ ( 4.0 Reviews )</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea consequat.</p>
+        <div class="customer-info">
+          <img src="images/jewelry-testi-1.jpg" alt="Brittany Jones" class="circular-image">
+          <div>
+            <p class="customer-name">Brittany Jones</p>
+            <p class="customer-title">Jewelry designer</p>
+          </div>
+        </div>
+        <p class="quote-icon">”</p>
+      </div>
+      <div class="testimonial-card">
+        <p>⭐⭐⭐⭐⭐ ( 4.0 Reviews )</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea consequat.</p>
+        <div class="customer-info">
+          <img src="images/jewelry-testi-2.jpg" alt="Kristen Brown" class="circular-image">
+          <div>
+            <p class="customer-name">Kristen Brown</p>
+            <p class="customer-title">Company ceo</p>
+          </div>
+        </div>
+        <p class="quote-icon">”</p>
+      </div>
+    </div>
+
+    <div class="testimonial-slide">
+      <div class="testimonial-card">
+        <p>⭐⭐⭐⭐⭐ ( 4.0 Reviews )</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio tempore quis voluptatum harum fugit et doloribus dolorum. Reprehenderit accusantium eum eaque odio expedita eius nobis ad quos! Nisi, laudantium aliquid.</p>
+        <div class="customer-info">
+          <img src="images/jewelry-testi-3.jpg" alt="Michael Smith" class="circular-image">
+          <div>
+            <p class="customer-name">Michael Smith</p>
+            <p class="customer-title">Marketing manager</p>
+          </div>
+        </div>
+        <p class="quote-icon">”</p>
+      </div>
+      <div class="testimonial-card">
+        <p>⭐⭐⭐⭐⭐ ( 4.0 Reviews )</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio tempore quis voluptatum harum fugit et doloribus dolorum. Reprehenderit accusantium eum eaque odio expedita eius nobis ad quos! Nisi, laudantium aliquid.</p>
+        <div class="customer-info">
+          <img src="images/jewelry-testi-4.jpg" alt="Sarah Johnson" class="circular-image">
+          <div>
+            <p class="customer-name">Sarah Johnson</p>
+            <p class="customer-title">Photographer</p>
+          </div>
+        </div>
+        <p class="quote-icon">”</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+                                        <!-- Jewelry News -->
+
+<section class="news-section">
+    <h2>Jewelry News</h2>
+    <div class="news-cards">
+
+      <!-- Card 1 -->
+      <div class="news-card">
+        <div class="image-wrapper">
+          <img src="images/news1.jpg" alt="Pearl Necklace">
+        </div>
+        <div class="news-content">
+          <div class="news-meta">02, MAR 2025 | By Andrew Johns</div>
+          <p>As part of our mission create space for women to express their sensuality without shame fear or the patriarchal gaze ...</p>
+          <a href="#" class="read-more">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="news-card">
+        <div class="image-wrapper">
+          <img src="images/news2.jpg" alt="Pearl Ring">
+        </div>
+        <div class="news-content">
+          <div class="news-meta">02, MAR 2025 | By Andrew Johns</div>
+          <p>As part of our mission create space for women to express their sensuality without shame fear or the patriarchal gaze ...</p>
+          <a href="#" class="read-more">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="news-card">
+        <div class="image-wrapper">
+          <img src="images/news3.jpg" alt="Pearl Earrings">
+        </div>
+        <div class="news-content">
+          <div class="news-meta">02, MAR 2025 | By Andrew Johns</div>
+          <p>As part of our mission create space for women to express their sensuality without shame fear or the patriarchal gaze ...</p>
+          <a href="#" class="read-more">READ MORE</a>
+        </div>
+      </div>
+
+    </div>
+</section>
+
+
+                                                            <!-- watch & reels -->
+  <h1 class="carousel-title">Watch & shop reels</h1>
+<div class="carousel-wrapper">
+   
+    <div class="carousel-track">
+      <!-- Card 1 -->
+      <div class="carousel-card">
+        <video class="carousel-bg" autoplay loop muted poster="thumb1.jpg">
+          <source src="images/video1.mp4" type="video/mp4"/>
+        </video>
+        <div class="carousel-overlay">
+          <img src="images/chicring1.jpg" class="product-thumb" alt="Chic diamond ring"/>
+          <div>
+            <h3 class="product-name">Chic diamond ring</h3>
+            <p class="product-price">Rs. 22.00</p>
+          </div>
+          <button class="add-to-cart-btn" onclick="alert('Added: Chic diamond ring')">ADD TO CART</button>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="carousel-card">
+        <video class="carousel-bg" autoplay loop muted poster="thumb2.jpg">
+          <source src="images/video2.mp4" type="video/mp4"/>
+        </video>
+        <div class="carousel-overlay">
+          <img src="images/gemstonjumka1.jpg" class="product-thumb" alt="Flower jhumka"/>
+          <div>
+            <h3 class="product-name">Flower jhumka</h3>
+            <p class="product-price">Rs. 18.00</p>
+          </div>
+          <button class="add-to-cart-btn" onclick="alert('Added: Flower jhumka')">ADD TO CART</button>
+        </div>
+      </div>
+       <!-- Card 3 -->
+      <div class="carousel-card">
+        <video class="carousel-bg" autoplay loop muted poster="thumb3.jpg">
+          <source src="images/video3.mp4" type="video/mp4"/>
+        </video>
+        <div class="carousel-overlay">
+          <img src="images/jewelry-pro-1(1).jpg" class="product-thumb" alt="Sherbi Ring"/>
+          <div>
+            <h3 class="product-name">Sherbi Ring</h3>
+            <p class="product-price">Rs. 22.00</p>
+          </div>
+          <button class="add-to-cart-btn" onclick="alert('Added: Sherbi Ring')">ADD TO CART</button>
+        </div>
+      </div>
+       <!-- Card 4 -->
+      <div class="carousel-card">
+        <video class="carousel-bg" autoplay loop muted poster="thumb4.jpg">
+          <source src="images/video4.mp4" type="video/mp4"/>
+        </video>
+        <div class="carousel-overlay">
+          <img src="images/dropgoldearing1.jpg" class="product-thumb" alt="Drop gold earring"/>
+          <div>
+            <h3 class="product-name">Drop gold earring</h3>
+            <p class="product-price">Rs. 22.00</p>
+          </div>
+          <button class="add-to-cart-btn" onclick="alert('Added: Drop gold earring')">ADD TO CART</button>
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="carousel-card">
+        <video class="carousel-bg" autoplay loop muted poster="thumb5.jpg">
+          <source src="images/video5.mp4" type="video/mp4"/>
+        </video>
+        <div class="carousel-overlay">
+          <img src="images/jewelry-pro-11(1).jpg" class="product-thumb" alt="Flower pendants"/>
+          <div>
+            <h3 class="product-name">Flower pendants</h3>
+            <p class="product-price">Rs. 22.00</p>
+          </div>
+          <button class="add-to-cart-btn" onclick="alert('Added: Flower pendants')">ADD TO CART</button>
+        </div>
+      </div>
+      <!-- Card 6 -->
+      <div class="carousel-card">
+        <video class="carousel-bg" autoplay loop muted poster="thumb3.jpg">
+          <source src="images/video6.mp4" type="video/mp4"/>
+        </video>
+        <div class="carousel-overlay">
+          <img src="images/jewelry-pro-1(1).jpg" class="product-thumb" alt="Sherbi Ring"/>
+          <div>
+            <h3 class="product-name">Sherbi Ring</h3>
+            <p class="product-price">Rs. 22.00</p>
+          </div>
+          <button class="add-to-cart-btn" onclick="alert('Added: Sherbi Ring')">ADD TO CART</button>
+        </div>
+      </div>
+      <!-- Repeat for more products -->
+    </div>
+     
+</div>
+<div class="carousel-navvv">
+<button class="carousel-arrow left active" onclick="prevSlide()">&#8592;</button>
+<button class="carousel-arrow right" disabled>&#8594;</button>
+
+</div>
+
+
+                                               <!-- footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section logo">
+          <img src="images/jewelry-4-logo.png" alt="">
+            <p>📍 55 East 10th street, new york,</p>
+            <p>    ny 10003, united states</p>
+            <p>📞  + (220) 123 456 7890</p>
+            <p>✉️  demo123546@gmail.com</p>
+          
+        </div>
+
+        <div class="footer-section">
+            <h3>Information</h3>
+            <p>About us</p>
+            <p>Contact us</p>
+            <p>Faq’s</p>
+            <p>News</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Privacy & terms</h3>
+            <p>Privacy policy</p>
+            <p>Refund policy</p>
+            <p>Shipping & return</p>
+            <p>Terms & condition</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Category</h3>
+            <p>Rings</p>
+            <p>Earring</p>
+            <p>Pendant</p>
+            <p>Necklaces</p>
+            <p>Bracelets</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Visit store</h3>
+            <p>Mon - sat : 10am - 11pm</p>
+            <p>Sun : 10am - 4pm</p>
+            <p>7 Days a week</p>
+        </div>
+    </div>
+<div>
+  <div>
+
+  </div>
+    <div class="social-icons">
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-meta"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-pinterest"></i>
+      <i class="fab fa-youtube"></i>
+      <p align="align-center"> Subscribe and get 15% discount.</p>
+
+    </div>
+<div class="subscribe-input-text">
+  <input class="subscribe-input" type="text" placeholder="Enter your email address">
+  <button class="subscribe-btn">Subscribe</button>
+</div>
+</div>
+   
+</footer>
+<div class="footer-bottom">
+            <p>Copyright © 2025 by spacingtech</p>
+            <div class="payment-logos">
+                <img src="images/visa.png" alt="Visa">
+                <img src="images/money.png" alt="MasterCard">
+                <img src="images/amex.png" alt="American Express">
+                <img src="images/discover.png" alt="Discover">
+            </div>
+</div>
+    <!-- javascript -->
+  <script>
+// header and footer
+    // dropdown
+      // Simple interactivity for the cart and wishlist counters
+        document.addEventListener('DOMContentLoaded', function() {
+            const cartBtn = document.querySelector('a[href="cart.html"]');
+            const wishlistBtn = document.querySelector('a[href="wishlist.html"]');
+            
+            cartBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const badge = this.querySelector('.count-badge');
+                badge.textContent = parseInt(badge.textContent) + 1;
+            });
+            
+            wishlistBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const badge = this.querySelector('.count-badge');
+                badge.textContent = parseInt(badge.textContent) + 1;
+            });
+            
+            // Dropdown functionality
+            const dropdowns = document.querySelectorAll('.dropdown');
+            
+            dropdowns.forEach(dropdown => {
+                dropdown.addEventListener('mouseenter', function() {
+                    this.querySelector('.dropdown-content').style.display = 'block';
+                });
+                
+                dropdown.addEventListener('mouseleave', function() {
+                    this.querySelector('.dropdown-content').style.display = 'none';
+                });
+            });
+        });
+   
+
+        // slider
+const customSlides = document.querySelectorAll(".custom-slide");
+let customIndex = 0;
+
+function showCustomSlide(index) {
+  customSlides.forEach((slide, i) => {
+    slide.classList.toggle("custom-active", i === index);
+  });
+}
+
+document.querySelector(".custom-left").addEventListener("click", () => {
+  customIndex = (customIndex - 1 + customSlides.length) % customSlides.length;
+  showCustomSlide(customIndex);
+});
+
+document.querySelector(".custom-right").addEventListener("click", () => {
+  customIndex = (customIndex + 1) % customSlides.length;
+  showCustomSlide(customIndex);
+});
+
+// Auto Slide
+setInterval(() => {
+  customIndex = (customIndex + 1) % customSlides.length;
+  showCustomSlide(customIndex);
+}, 5000);
+
+showCustomSlide(customIndex);
+
+
+    
+
+
+// countdown 1
+document.querySelectorAll('.product-card').forEach(card => {
+  const endTime = new Date(card.dataset.endtime).getTime();
+  const daysEl = card.querySelector('.days');
+  const hoursEl = card.querySelector('.hours');
+  const minutesEl = card.querySelector('.minutes');
+  const secondsEl = card.querySelector('.seconds');
+
+  function updateCountdown() {
+    const now = new Date().getTime();
+    const timeLeft = endTime - now;
+
+    if (timeLeft <= 0) {
+      daysEl.textContent = hoursEl.textContent = minutesEl.textContent = secondsEl.textContent = "00";
+      return;
+    }
+
+    const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+    daysEl.textContent = String(days).padStart(2, '0');
+    hoursEl.textContent = String(hours).padStart(2, '0');
+    minutesEl.textContent = String(minutes).padStart(2, '0');
+    secondsEl.textContent = String(seconds).padStart(2, '0');
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+});
+
+                                                      
+
+
+
+                                              // video banner
+// Get elements
+  const playBtn = document.getElementById("playBtn");
+  const videoModal = document.getElementById("videoModal");
+  const closeBtn = document.getElementById("closeBtn");
+  const promoVideo = document.getElementById("promoVideo");
+
+  // Open modal & play video
+  playBtn.addEventListener("click", () => {
+    videoModal.style.display = "flex";  // show modal
+    promoVideo.currentTime = 0;         // start from beginning
+    promoVideo.play();
+  });
+
+  // Close modal & pause video
+  closeBtn.addEventListener("click", () => {
+    videoModal.style.display = "none";  // hide modal
+    promoVideo.pause();
+  });
+
+  // Close modal when clicking outside video
+  window.addEventListener("click", (e) => {
+    if (e.target === videoModal) {
+      videoModal.style.display = "none";
+      promoVideo.pause();
+    }
+  });
+                          
+                                                // happy customer
+  document.addEventListener('DOMContentLoaded', () => {
+  const slides = document.querySelectorAll('.testimonial-slide');
+  let currentSlide = 0;
+
+  function showSlide() {
+    slides.forEach(slide => slide.classList.remove('active'));
+    slides[currentSlide].classList.add('active');
+  }
+
+  function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide();
+  }
+
+  // Show the first slide initially
+  showSlide();
+
+  // Change slide every 4 seconds
+  setInterval(nextSlide, 4000);
+});
+
+
+
+                                                   // watch and reels section
+const cardWidth = 254;
+const track = document.querySelector('.carousel-track');
+
+function prevSlide() {
+  pos = Math.min(pos + cardWidth, 0);
+  track.style.transform = `translateX(${pos}px)`;
+}
+function nextSlide() {
+  const maxScroll = -cardWidth * (track.children.length - 5);
+  pos = Math.max(pos - cardWidth, maxScroll);
+  track.style.transform = `translateX(${pos}px)`;
+}                                                   
+                                                             
+          
+          
+document.addEventListener('DOMContentLoaded', function() {
+    // Find your existing cart icon link
+    const cartIcon = document.querySelector('.nav-icons a[href=""]'); // The cart link with empty href
+    const cartSidebar = document.getElementById('cartSidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    const closeBtn = document.getElementById('closeBtn');
+
+    // Function to open cart
+    function openCart(e) {
+        e.preventDefault();
+        cartSidebar.classList.add('active');
+        sidebarOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    // Function to close cart
+    function closeCart() {
+        cartSidebar.classList.remove('active');
+        sidebarOverlay.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+
+    // Event listeners
+    if (cartIcon) {
+        cartIcon.addEventListener('click', openCart);
+    }
+    
+    closeBtn.addEventListener('click', closeCart);
+    sidebarOverlay.addEventListener('click', closeCart);
+
+    // Close with ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && cartSidebar.classList.contains('active')) {
+            closeCart();
+        }
+    });
+
+    // Quantity controls
+    document.querySelectorAll('.qty-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const input = this.parentNode.querySelector('.qty-input');
+            let value = parseInt(input.value);
+            
+            if (this.textContent === '+') {
+                value++;
+            } else if (this.textContent === '-' && value > 1) {
+                value--;
+            }
+            
+            input.value = value;
+            // Update cart count badge here if needed
+        });
+    });
+
+    // Remove item
+    document.querySelectorAll('.remove-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const cartItem = this.closest('.cart-item');
+            cartItem.style.transform = 'translateX(100%)';
+            cartItem.style.opacity = '0';
+            
+            setTimeout(() => {
+                cartItem.remove();
+                // Update cart count and total here
+            }, 300);
+        });
+    });
+});
+
+
+
+</script>
+
+</body>
+</html>
